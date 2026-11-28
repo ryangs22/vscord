@@ -306,6 +306,9 @@
         }
     ],
     "KNOWN_EXTENSIONS": {
+        "/^vite\\.config\\.(js|cjs|mjs|ts)$/i": {
+            "image": "vite"
+        },
         "/^rspack\\.config\\.(js|cjs|mjs|ts)$/i": {
             "image": "rspack"
         },

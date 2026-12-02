@@ -12,7 +12,9 @@ target_files = [
     "postcss.png",
     "rspack.png",
     "tsconfig.png",
-    "vite.png"
+    "vite.png",
+    "tsx.png",
+    "jsx.png"
 ]
 
 os.makedirs(dst_folder, exist_ok=True)
